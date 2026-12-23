@@ -4,7 +4,7 @@ Site statique des soins infirmiers à domicile, tout Bruxelles.
 
 - Téléphone : 0470 70 17 67
 - E-mail : info@yanocare.be
-- Cabinet : Rue Souveraine 9, 1050 Bruxelles
+- Téléphone : 0470 70 17 67
 
 ## Hostinger
 
