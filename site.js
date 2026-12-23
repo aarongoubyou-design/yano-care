@@ -38,7 +38,7 @@ function paint() {
   const items = readAvis();
   list.innerHTML = items.length
     ? items.map((item) => "<article class='avis'><p>" + esc(item.text) + "</p><p class='fine'>" + esc(item.name) + "</p></article>").join("")
-    : "<p class='empty'>Pas encore d\u2019avis enregistr\u00e9 sur cet appareil.</p>";
+    : "";
 }
 paint();
 document.getElementById("review").addEventListener("submit", (e) => {
@@ -48,7 +48,4 @@ document.getElementById("review").addEventListener("submit", (e) => {
   localStorage.setItem(key, JSON.stringify(all));
   paint();
   e.target.reset();
-  const n = document.getElementById("avis-note");
-  n.hidden = false;
-  n.textContent = "Avis gard\u00e9 sur cet appareil.";
 });
