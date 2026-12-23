@@ -24,6 +24,7 @@ nav.desk{font-size:.8rem;gap:.65rem}
 
 .mobile-nav[hidden]{display:none!important}
 .sticky.is-hidden{display:none!important}
+.pair{display:grid;gap:1rem;margin-top:1.5rem}
 .pair img{width:100%;height:16rem;object-fit:cover;border-radius:1.5rem;display:block}
 @media(min-width:720px){.pair{grid-template-columns:1fr 1fr}}
 
