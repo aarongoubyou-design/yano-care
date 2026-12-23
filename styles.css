@@ -25,3 +25,35 @@ nav.desk{font-size:.8rem;gap:.65rem}
 .pair{display:grid;gap:1rem;margin-top:1.5rem}
 .pair img{width:100%;height:16rem;object-fit:cover;border-radius:1.5rem;display:block}
 @media(min-width:720px){.pair{grid-template-columns:1fr 1fr}}
+
+img{max-width:100%}
+.brand img{height:3rem;max-width:46vw}
+.bar{flex-wrap:wrap}
+.actions .btn{justify-content:center}
+@media(max-width:719px){
+  .wrap{padding:1rem .85rem 6.5rem}
+  .hero,.panel,.hire{padding:1.35rem 1rem}
+  .today{padding:1.1rem}
+  section.block{padding:2.4rem .1rem}
+  h1{font-size:clamp(1.65rem,7.5vw,2.05rem)}
+  h2,.sub{font-size:clamp(1.4rem,6vw,1.75rem)}
+  .num{font-size:1.85rem;overflow-wrap:anywhere}
+  .actions{flex-direction:column}
+  .actions .btn,.btn.wide{width:100%}
+  .soin img,.pair img{height:12.5rem}
+  .soin .copy{padding:1.15rem 1.15rem 1.35rem}
+  .signature{font-size:1.25rem;padding:0 .5rem}
+  .sticky{left:.75rem;right:.75rem;bottom:max(.75rem,env(safe-area-inset-bottom))}
+}
+@media(min-width:720px) and (max-width:899px){
+  .soin{grid-template-columns:1fr}
+  .soin img{height:16rem;min-height:0}
+}
+@media(min-width:900px) and (max-width:1099px){
+  .values{grid-template-columns:1fr 1fr}
+}
+@media(min-width:1200px){
+  .brand img{height:4.25rem;max-width:none}
+  nav.desk{flex-wrap:wrap;justify-content:flex-end;row-gap:.2rem;max-width:40rem}
+}
+
