@@ -49,3 +49,9 @@ document.getElementById("review").addEventListener("submit", (e) => {
   paint();
   e.target.reset();
 });
+const sticky = document.querySelector(".sticky");
+if (sticky) {
+  const syncSticky = () => sticky.classList.toggle("is-hidden", window.scrollY < 520);
+  syncSticky();
+  window.addEventListener("scroll", syncSticky, { passive: true });
+}
